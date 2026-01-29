@@ -1,0 +1,151 @@
+.no-border,
+.no-border td{
+    border: none;
+    padding: 0px;
+}
+.no-border th {
+    border: none !important;
+    border-collapse: collapse !important;
+}
+.sticky-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.sticky-table thead th {
+    position: sticky;
+    top: 0;
+    background: #BDBFC9;
+    z-index: 10;
+}
+
+.sticky-table th,
+.sticky-table td {
+    padding: 8px;
+    border: 1px solid #ddd;
+    vertical-align: top;
+}
+.sticky-table thead th { top: 20px; }
+
+.sticky-table tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.sticky-table tbody tr:nth-child(even) {
+    background-color: #f2f3f7;
+}
+.sticky-table tbody tr:hover {
+    background-color: rgba(189, 191, 201, 0.49);
+}
+.sticky-table tbody tr {
+    transition: background-color 120ms ease-in-out;
+}
+/* Cada campo */
+.formulario-valores p {
+    margin-bottom: 18px;
+}
+
+/* Título do subitem */
+.formulario-valores p > strong {
+    display: block;
+    margin-bottom: 6px;
+}
+
+/* Inputs gerais */
+.formulario-valores input[type="text"],
+.formulario-valores textarea,
+.formulario-valores select {
+    width: 100%;
+    padding: 6px;
+    box-sizing: border-box;
+}
+
+/* Radios e checkboxes */
+.formulario-valores input[type="radio"],
+.formulario-valores input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+/* Input + unidade */
+.campo-com-unidade {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.campo-com-unidade input {
+    flex: 1;
+}
+
+.campo-com-unidade .unidade {
+    font-weight: bold;
+    color: #555;
+    white-space: nowrap;
+}
+
+/* Texto obrigatório */
+.obrigatorio {
+    color: red;
+    font-weight: bold;
+}
+.formulario-valores th {
+    border: 2px solid #000;
+}
+.formulario-valores td {
+    border: 2px solid #000;
+    word-wrap: break-word;
+}
+
+/* Catarina */
+table.listagem th {
+    background-color: slategray;
+}
+
+table.listagem tbody tr:nth-child(odd) td {
+    background-color: white;
+}
+
+table.listagem tbody tr:nth-child(even) td {
+    background-color: whitesmoke;
+}
+
+table.listagem tbody tr:hover td {
+    background-color: lightgray;
+}
+
+/* Transição suave */
+table.listagem tbody tr {
+    transition: background-color 120ms ease-in-out;
+}
+table.listagem tbody tr:hover td {
+    cursor: pointer;
+}
+table.listagem {
+    border-collapse: collapse;
+}
+
+table.listagem td,
+table.listagem th {
+    border-left: 0.5px solid #ccc;
+    border-right: none;
+    border-top: none;
+    border-bottom: 1px solid #ccc;
+}
+table.listagem td {
+    line-height: 1.5;
+}
+.tabela-container {
+    overflow-x: auto;
+}
+
+.tabela-container table {
+    min-width: 900px;
+}
+.resultado {
+    width: 300px;
+    border: 3px solid black;
+    padding-right: 50px;
+    margin: 20px;
+}
+
